@@ -1,0 +1,1 @@
+Copyright (c) 2024 Eric Gionet ([gionet.c.eric@gmail.com](mailto:gionet.c.eric@gmail.com))
